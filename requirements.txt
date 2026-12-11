@@ -1,0 +1,17 @@
+# Core runtime (also declared in pyproject.toml). Install the project itself with:
+#   pip install -e ".[dev]"            # core + tests
+#   pip install -e ".[train,sim,dev]"  # everything
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+pyyaml>=6.0
+h5py>=3.10
+tqdm>=4.66
+pytest>=8.0
+
+# Training / simulation extras (uncomment or use the extras above).
+# On DGX B200 (Blackwell) install a CUDA 12.8+ build of PyTorch, e.g.:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+# torch>=2.7
+# scikit-learn>=1.4
+# matplotlib>=3.8

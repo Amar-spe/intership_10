@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+runs/
+data/raw/*
+data/processed/*
+data/synthetic/*
+!data/**/.gitkeep
+data.zip.zip
+.deepeval/
